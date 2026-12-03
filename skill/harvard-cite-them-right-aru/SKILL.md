@@ -131,7 +131,7 @@ AI notes: author is the company (OpenAI, Anthropic, Google, Microsoft), not "Ope
 
 ## Legacy-style check
 
-If the user pastes an existing reference, correct it and point out any of these (old ARU Harvard / pre-13th errors): year without brackets (`Smith, J., 2019.`), `ed.` for edition, `[online]`, `<URL>`, `[Accessed …]`, `Available from:`, `n.d.`, `Anon.`, `&` between authors, `pp.12` without space, place of publication (`London:`), access date after a DOI, untitled article titles without quotes, title case in book/article titles.
+If the user pastes an existing reference, correct it and point out any of these (old ARU Harvard / pre-13th errors): year without brackets (`Smith, J., 2019.`), `ed.` for edition, `[online]`, `<URL>`, `[Accessed …]`, `Available from:`, `n.d.`, `Anon.`, `&` between authors, `pp.12` without space, place of publication (`London:`), access date after a DOI, article titles without quotes, title case in book/article titles.
 
 ## Output format
 
