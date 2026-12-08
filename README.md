@@ -1,6 +1,8 @@
-# How to Cite Sources in Cite Them Right Harvard Referencing
+# Harvard-ish: Cite Them Right Harvard references for Claude
 
-Rules and a Claude skill that turn a **file, link, photo or copied text** into a correct Harvard reference in **Cite Them Right (13th edition, 2025)** style, as required at **Anglia Ruskin University (ARU)**: a reference-list entry plus an in-text citation.
+Harvard-ish is a Claude plugin that turns a **file, link, photo, screenshot or copied text** into a correct Harvard reference in **Cite Them Right (13th edition, 2025)** style, as required at **Anglia Ruskin University (ARU)** and other universities that use Cite Them Right: a reference-list entry plus an in-text citation, ready to paste. It covers about 70 source types, from books and journal articles to TikTok videos, AI chats, films, maps and archive material, flags missing details instead of inventing them, and corrects entries in the retired "ARU Harvard" style or older editions.
+
+The plugin contains one skill, `cite`, and no code: no scripts, hooks, MCP servers or connectors.
 
 ## Contents
 
@@ -54,7 +56,9 @@ The skill was checked against the 13th-edition book (Pears and Shields, 2025). T
 
 ## Privacy
 
-Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, the skill tells Claude to look it up with Claude's own web tools, as it would without the plugin: the link itself, `doi.org` and the Crossref API (`api.crossref.org`) for DOIs, and the Open Library API (`openlibrary.org`) for ISBNs. Only the link, DOI or ISBN is sent in these lookups, and only when Claude's web tools are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+
+The `promo/` folder holds a static promotional web page and its images. It is not used by the plugin; when you open the page in a browser it loads fonts from Google Fonts.
 
 Questions: open an issue at https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right/issues.
 
