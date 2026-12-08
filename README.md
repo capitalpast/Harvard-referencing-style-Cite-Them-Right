@@ -8,7 +8,7 @@ Rules and a Claude skill that turn a **file, link, photo or copied text** into a
 |---|---|
 | [`skill/harvard-cite-them-right-aru/SKILL.md`](skill/harvard-cite-them-right-aru/SKILL.md) | Claude skill: workflow, global rules, templates and examples for about 70 source types with CTR 13 section numbers, legacy-style check, output format |
 | [`project-instructions.md`](project-instructions.md) | Short version to paste into a Claude project as project instructions |
-| [`docs/tests/test-run-2-ctr13-book.md`](docs/tests/test-run-2-ctr13-book.md) | Test run with 31 sources (books, social media, AI, images, film, archives, maps …) checked against the 13th-edition book |
+| [`docs/tests/`](docs/tests/) | Test runs with 47 sources (books, social media, AI, images, film, archives, maps …) checked against the 13th-edition book |
 | [`docs/recherche-bericht-ctr-13-aru.md`](docs/recherche-bericht-ctr-13-aru.md) | Earlier research report from university guides: ARU guidance, changes from the 12th to the 13th edition, sources |
 | [`docs/research-notes/`](docs/research-notes/) | Raw research notes by topic |
 
