@@ -1,7 +1,7 @@
 {
   "name": "harvard-ish",
   "displayName": "Harvard-ish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Harvard references in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University, from files, links, photos, screenshots or copied text: reference-list entry plus in-text citation. Independent project, not affiliated with Bloomsbury Publishing or any university.",
   "author": {
     "name": "capitalpast",
