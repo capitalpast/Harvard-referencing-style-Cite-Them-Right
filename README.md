@@ -1,39 +1,39 @@
 # How to Cite Sources in Cite Them Right Harvard Referencing
 
-Regelwerk und Claude-Skill, um aus einer **Datei, einem Link, einem Foto oder kopiertem Text** automatisch eine korrekte Harvard-Referenz im Stil **Cite Them Right (13. Auflage, 2025)** zu erzeugen – so, wie sie an der **Anglia Ruskin University (ARU)** verlangt wird: Literaturlisten-Eintrag (*reference list*) plus Kurzbeleg im Text (*in-text citation*).
+Rules and a Claude skill that turn a **file, link, photo or copied text** into a correct Harvard reference in **Cite Them Right (13th edition, 2025)** style, as required at **Anglia Ruskin University (ARU)**: a reference-list entry plus an in-text citation.
 
-## Inhalt
+## Contents
 
-| Datei | Zweck |
+| File | Purpose |
 |---|---|
-| [`skill/harvard-cite-them-right-aru/SKILL.md`](skill/harvard-cite-them-right-aru/SKILL.md) | Claude-Skill: Arbeitsablauf, globale Regeln, Vorlagen + Beispiele für ~45 Quelltypen, Altstil-Prüfung, Ausgabeformat |
-| [`project-instructions.md`](project-instructions.md) | Kurzfassung zum Einfügen als Projektanweisung in ein Claude-Projekt |
-| [`docs/recherche-bericht-ctr-13-aru.md`](docs/recherche-bericht-ctr-13-aru.md) | Recherchebericht (Englisch) mit Belegen: ARU-Vorgaben, Änderungen 12.→13. Auflage, unsichere Punkte, Quellen |
-| [`docs/research-notes/`](docs/research-notes/) | Rohnotizen der Recherche je Teilthema |
+| [`skill/harvard-cite-them-right-aru/SKILL.md`](skill/harvard-cite-them-right-aru/SKILL.md) | Claude skill: workflow, global rules, templates and examples for about 70 source types with CTR 13 section numbers, legacy-style check, output format |
+| [`project-instructions.md`](project-instructions.md) | Short version to paste into a Claude project as project instructions |
+| [`docs/tests/test-run-2-ctr13-book.md`](docs/tests/test-run-2-ctr13-book.md) | Test run with 31 sources (books, social media, AI, images, film, archives, maps …) checked against the 13th-edition book |
+| [`docs/recherche-bericht-ctr-13-aru.md`](docs/recherche-bericht-ctr-13-aru.md) | Earlier research report from university guides: ARU guidance, changes from the 12th to the 13th edition, sources |
+| [`docs/research-notes/`](docs/research-notes/) | Raw research notes by topic |
 
-## So benutzt du es
+## How to use it
 
-1. **Als Skill:** den Skill in Claude speichern (Einstellungen → Skills). Danach einfach in einen Chat einfügen: „Harvard-Referenz bitte“ + Link / PDF / Foto der Titelseite / kopierten Text.
-2. **Als Projekt:** ein Claude-Projekt anlegen und den Text aus `project-instructions.md` als Projektanweisung einfügen.
+1. **As a skill:** save the skill in Claude (Settings → Skills). Then paste into a chat: "Harvard reference please" plus a link, PDF, photo of the title page or copied text.
+2. **As a project:** create a Claude project and paste the text from `project-instructions.md` as project instructions.
 
-Claude antwortet mit Quelltyp, Eintrag für die Literaturliste, Kurzbeleg im Text und einer Liste fehlender oder zu prüfender Angaben.
+Claude replies with the source type, the reference-list entry, the in-text citation and a list of missing or uncertain details.
 
-## Wichtigste Regeln auf einen Blick
+## Key rules at a glance
 
-- ARU nutzt seit September 2022 **Cite Them Right Harvard**, aktuell die **13. Auflage** – das alte „ARU Harvard“ gilt nicht mehr.
-- 13. Auflage: **kein Verlagsort** mehr, Titel in **Satzschreibung** (sentence case), Absatznummern (`para.`) als Fundstelle erlaubt.
+- ARU has used **Cite Them Right Harvard** since September 2022, now the **13th edition**. The old "ARU Harvard" style no longer applies.
+- 13th edition: **no place of publication**, titles in **sentence case** in the reference list, paragraph numbers (`para.`) allowed as locators.
 - `Cottrell, S. (2019) *The study skills handbook*. 5th edn. Red Globe Press.`
-- `Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', *Social Marketing Quarterly*, 25(4), pp. 275-290. Available at: https://doi.org/10.1177/1524500419882391`
-- Im Text: `(Cottrell, 2019, p. 12)` · `(Larson and Farac, 2019)` · ab 4 Autoren `(Wong et al., 2015)`
+- `Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', *Social Marketing Quarterly*, 25(4), pp. 275–290. Available at: https://doi.org/10.1177/1524500419882391`
+- In-text: `(Cottrell, 2019, p. 12)` · `(Larson and Farac, 2019)` · 4+ authors `(Wong et al., 2015)` · video `(TED, 2024, 15:50)`
 
-## Hinweise
+## Notes
 
-Cite Them Right Online ist kostenpflichtig und konnte nicht direkt gelesen werden. Die Regeln stützen sich auf ARU-Seiten und Hochschul-Leitfäden, die die 13. Auflage wiedergeben. Mit ⚠ markierte Vorlagen (z. B. Datensätze, Normen, Statutory Instruments, Live-Vorlesungen) sind abgeleitet und sollten mit ARU-Login in Cite Them Right Online geprüft werden.
+The skill was checked against the 13th-edition book (Pears and Shields, 2025). Templates marked ⚠ (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online (ARU login).
 
-## Quellen
+## Sources
 
-- The Open University: [Quick guide to Harvard referencing (Cite Them Right)](https://university.open.ac.uk/library/referencing-and-plagiarism/quick-guide-to-harvard-referencing-cite-them-right)
-- [Cite Them Right Online](https://www.citethemrightonline.com/)
-- London Metropolitan University: [Cite Them Right Harvard](https://libguides.londonmet.ac.uk/referencing/ctr)
-- Anglia Ruskin University: [Harvard referencing (CTR)](https://anglia.libguides.com/harvardctr/home) · [Library: Cite Them Right](https://library.aru.ac.uk/referencing/ctr.html) · [ARU Harvard vs CTR](https://libweb.anglia.ac.uk/referencing/ctrcompare.html) · [Referencing AI](https://anglia.libguides.com/AI/Referencing)
 - Pears, R. and Shields, G. (2025) *Cite them right: the essential referencing guide*. 13th edn. Bloomsbury Academic.
+- [Cite Them Right Online](https://www.citethemrightonline.com/) (updated to the 13th edition on 31 July 2025)
+- The Open University: [Quick guide to Harvard referencing (Cite Them Right)](https://university.open.ac.uk/library/referencing-and-plagiarism/quick-guide-to-harvard-referencing-cite-them-right)
+- Anglia Ruskin University: [Harvard referencing (CTR)](https://anglia.libguides.com/harvardctr/home) · [Library: Cite Them Right](https://library.aru.ac.uk/referencing/ctr.html) · [ARU Harvard vs CTR](https://libweb.anglia.ac.uk/referencing/ctrcompare.html) · [Referencing AI](https://anglia.libguides.com/AI/Referencing)
