@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harvard CTR13 skill</title>
-<meta name="claude:search" content="Promo page for an independent Claude skill that turns links, files, photos, screenshots and copied text into Harvard references in Cite Them Right style, 13th edition. A live example switcher shows the source, the reference list entry and the in-text citation. Highlighter-yellow landing page with a red proofreading pen, available in English, Spanish and German.">
+<meta name="claude:search" content="Promo page for an independent Claude skill that turns links, files, photos, screenshots and copied text into Harvard references in Cite Them Right style, 13th edition. A live example switcher shows the source, the reference list entry and the in-text citation. Landing page in deep red, papyrus and rose tones like an old reference book, available in English, Spanish and German.">
 <meta property="og:title" content="Paste a source. Get the Harvard reference.">
 <meta property="og:description" content="A Claude skill for Cite Them Right Harvard, 13th edition (2025).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
 <style>
 /* VOICE everyday study tool, confident and friendly, for students
-   IDEA a reference list page under a highlighter, marked up with a proofreader's red pen
+   IDEA an archive's reference list on old paper, bound in dark red, marked up in red ink
    PICTURE live demo: a source (post, video, chat, book photo, PDF) turning into a finished reference card
-   COLOUR white paper, black ink, highlighter yellow field, red pen accent; night: #131313 with the same yellow
-   TYPE Archivo wide 800 for display and UI, Source Serif 4 for the references themselves
+   COLOUR the person's palette: Papyrus ground, Meteorite ink, Tibetan Red hero field, Baroque Rose accent, Vintage Violet support, Black Robe band; night on Meteorite
+   TYPE Source Serif 4 700 for headings and references, Archivo for UI
    LAYOUT laptop: title across the top of the yellow band, demo beneath it full width (source left, card right); phone: title, tabs, source, card */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131313);--ink:light-dark(#111111,#f2f0ea);--soft:light-dark(#5a5a5a,#a9a7a0);--hi:#ffe94a;--hiInk:#111;--pen:light-dark(#d92d20,#ff6b5e);--paper:light-dark(#ffffff,#1d1d1d);--line:light-dark(#e3e1d9,#2e2e2e);--card:light-dark(#f6f5f0,#1a1a1a)}
+:root{color-scheme:light dark;--bg:light-dark(#F1ECD8,#2B2929);--ink:light-dark(#2B2929,#F2F0EB);--soft:light-dark(#634F62,#cfc4c9);--hi:#B35A66;--red:#782A39;--pap:#F1ECD8;--ant:#F2F0EB;--met:#2B2929;--robe:#2D2E30;--vio:#634F62;--pen:light-dark(#782A39,#d4848f);--paper:light-dark(#F2F0EB,#2D2E30);--line:light-dark(#ddd4bc,#45403f);--card:light-dark(#F2F0EB,#2D2E30)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -25,31 +25,31 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,syste
 a{color:inherit}
 .band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.hero{background:var(--hi);color:var(--hiInk)}
+.hero{background:var(--red);color:var(--pap)}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:clamp(24px,4vw,48px)}
 .brand{font-weight:800;font-stretch:112%;font-size:17px;display:flex;gap:10px;align-items:center}
-.brand i{display:inline-grid;place-items:center;width:30px;height:30px;background:#111;color:var(--hi);font-style:normal;font-family:'Source Serif 4',serif;font-size:19px;border-radius:4px}
-.lang{display:flex;border:2px solid #111;border-radius:999px;overflow:hidden}
-.lang button{font:600 14px Archivo,sans-serif;border:0;background:transparent;color:#111;padding:0 16px;min-height:40px;cursor:pointer}
-.lang button[aria-pressed=true]{background:#111;color:var(--hi)}
+.brand i{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--pap);color:var(--red);font-style:normal;font-family:'Source Serif 4',serif;font-size:19px;border-radius:4px}
+.lang{display:flex;border:2px solid var(--pap);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px Archivo,sans-serif;border:0;background:transparent;color:var(--pap);padding:0 16px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--pap);color:var(--red)}
 .lang button:focus-visible,.tab:focus-visible,.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
-h1{font-weight:800;font-stretch:115%;font-size:clamp(34px,5.6vw,60px);line-height:1.02;letter-spacing:-.025em;margin:0;max-width:16ch;text-wrap:balance}
+h1{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:clamp(36px,5.8vw,64px);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:16ch;text-wrap:balance}
 .lede{font-size:clamp(16px,1.6vw,19px);max-width:62ch;margin:18px 0 0}
 .heroTop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
 .inputs{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-.inputs span{border:2px solid #111;border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;background:#fff8c2;white-space:nowrap}
+.inputs span{border:2px solid color-mix(in srgb,var(--pap) 60%,transparent);color:var(--pap);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;background:var(--vio);white-space:nowrap}
 .inputsLbl{width:100%;text-align:right;font-size:14px;margin-bottom:2px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin-top:clamp(24px,3.5vw,40px);scrollbar-width:thin}
-.tab{flex:none;font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid #111;background:transparent;color:#111;cursor:pointer}
-.tab[aria-selected=true]{background:#111;color:var(--hi)}
+.tab{flex:none;font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid color-mix(in srgb,var(--pap) 60%,transparent);background:transparent;color:var(--pap);cursor:pointer}
+.tab[aria-selected=true]{background:var(--pap);color:var(--red);border-color:var(--pap)}
 .demo{display:grid;grid-template-columns:minmax(0,.85fr) 56px minmax(0,1.6fr);align-items:stretch;margin-top:8px}
-.src{background:#111;color:#f2f0ea;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;min-height:300px}
-.srcHead{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:#cfcbbf}
-.srcHead b{background:var(--hi);color:#111;border-radius:6px;padding:1px 8px;font-weight:700}
+.src{background:var(--met);color:var(--ant);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;min-height:300px}
+.srcHead{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:#cfc4c9}
+.srcHead b{background:var(--hi);color:var(--ant);border-radius:6px;padding:1px 8px;font-weight:700}
 .mock{flex:1;display:grid;place-items:center}
 .arrow{display:grid;place-items:center}
 .arrow svg{width:44px;height:44px}
-.out{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(18px,2.4vw,28px);box-shadow:0 0 0 2px #111;display:grid;gap:14px;align-content:start}
+.out{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(18px,2.4vw,28px);box-shadow:8px 8px 0 color-mix(in srgb,var(--met) 45%,transparent);display:grid;gap:14px;align-content:start}
 .row{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:12px}
 .row:first-child{border-top:0;padding-top:0}
 .k{font-weight:700;font-size:14px;color:var(--soft)}
@@ -59,7 +59,7 @@ h1{font-weight:800;font-stretch:115%;font-size:clamp(34px,5.6vw,60px);line-heigh
 .chk{font-size:15px}
 .chk.warn{color:var(--pen);font-weight:600}
 .copy{font:600 14px Archivo,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;justify-self:start}
-.note{font-size:13px;margin-top:14px;color:#3d3a2a}
+.note{font-size:13px;margin-top:14px;color:color-mix(in srgb,var(--pap) 85%,transparent)}
 /* mocks */
 .tw{background:#fff;color:#111;border-radius:12px;padding:14px;width:100%;max-width:300px;font-size:15px}
 .tw .twh{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:8px}
@@ -75,7 +75,7 @@ h1{font-weight:800;font-stretch:115%;font-size:clamp(34px,5.6vw,60px);line-heigh
 .chat p{margin:0;padding:9px 12px;border-radius:12px;max-width:85%}
 .chat .u{background:#2f2f2f;justify-self:end}
 .chat .a{background:#f2f0ea;color:#111}
-.book{width:150px;aspect-ratio:2/3;border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#0d4f8b 0 8%,#1667ad 8% 100%);color:#fff;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-4deg);box-shadow:8px 10px 0 #00000055;font-family:'Source Serif 4',serif}
+.book{width:150px;aspect-ratio:2/3;border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#243d31 0 8%,#314F40 8% 100%);color:#fff;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-4deg);box-shadow:8px 10px 0 #00000055;font-family:'Source Serif 4',serif}
 .book b{font-size:19px;line-height:1.1}
 .book small{font-family:Archivo,sans-serif;font-size:12px}
 .pdf{background:#fff;color:#111;width:200px;aspect-ratio:1/1.3;border-radius:4px;padding:14px;font-size:11px;line-height:1.35;box-shadow:6px 8px 0 #00000055}
@@ -89,19 +89,19 @@ h1{font-weight:800;font-stretch:115%;font-size:clamp(34px,5.6vw,60px);line-heigh
 .film{width:100%;max-width:300px;aspect-ratio:16/9;border-radius:10px;background:radial-gradient(circle at 70% 30%,#e9f1f7,#7b98ae 45%,#22313d);display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:800;font-stretch:112%;font-size:18px}
 /* sections */
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:24px;border-bottom:3px solid var(--ink);padding-bottom:28px}
-.fact b{display:block;white-space:nowrap;font-weight:800;font-stretch:115%;font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.03em}
+.fact b{display:block;white-space:nowrap;font-family:'Source Serif 4',Georgia,serif;font-weight:700;color:var(--pen);font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.03em}
 .fact span{font-size:16px;color:var(--soft)}
-h2{font-weight:800;font-stretch:112%;font-size:clamp(28px,3.6vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:clamp(28px,3.6vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
 .sub{color:var(--soft);max-width:62ch;margin:0 0 28px}
 .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:28px 36px}
 .grp h3{font-size:18px;margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
 .grp ul{list-style:none;margin:0;padding:0}
 .grp li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line);font-size:15px}
 .grp li em{font-style:normal;font-size:13px;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
-.grp li.new span{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--hi) 75%,transparent) 55%)}
+.grp li.new span{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--hi) 38%,transparent) 55%)}
 .pen{background:var(--card)}
 .penGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
-.sheet{background:var(--paper);border-radius:12px;padding:22px;box-shadow:0 0 0 1px var(--line)}
+.sheet{background:var(--bg);border-radius:12px;padding:22px;box-shadow:0 0 0 1px var(--line)}
 .sheet h3{margin:0 0 12px;font-size:16px;color:var(--soft)}
 .sheet .ref{font-size:18px;margin:0 0 18px}
 del{text-decoration:line-through 2px var(--pen);color:var(--soft)}
@@ -113,13 +113,13 @@ ins{text-decoration:none;color:var(--pen);font-family:Archivo,sans-serif;font-we
 .step{border-top:3px solid var(--ink);padding-top:14px}
 .step h3{margin:0 0 6px;font-size:18px}
 .step p{margin:0;color:var(--soft);font-size:15px}
-.step code{font-family:'Source Serif 4',serif;background:color-mix(in srgb,var(--hi) 60%,transparent);color:var(--ink);padding:0 4px;border-radius:3px}
-.get{background:#111;color:#f2f0ea}
+.step code{font-family:'Source Serif 4',serif;background:color-mix(in srgb,var(--hi) 30%,transparent);color:var(--ink);padding:0 4px;border-radius:3px}
+.get{background:var(--robe);color:var(--ant)}
 .getGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
-.get h2{color:var(--hi)}
+.get h2{color:#d4848f}
 .get ol{margin:0;padding-left:1.3em;display:grid;gap:10px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--hi);color:#111;font-weight:700;text-decoration:none;margin-top:22px}
-.who{border:2px solid #444;border-radius:14px;padding:20px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--pap);color:var(--red);font-weight:700;text-decoration:none;margin-top:22px}
+.who{border:2px solid var(--vio);border-radius:14px;padding:20px}
 .who p{margin:0 0 10px}
 footer{font-size:14px;color:var(--soft)}
 footer p{max-width:80ch;margin:0 0 8px}
@@ -127,7 +127,7 @@ footer p{max-width:80ch;margin:0 0 8px}
 @media(max-width:720px){.demo{grid-template-columns:1fr}.arrow{height:44px}.arrow svg{transform:rotate(90deg)}.src{min-height:0}.mock{min-height:180px}.row{grid-template-columns:1fr;gap:4px}}
 @media(max-width:600px){.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.out.flash{animation:hl .6s ease-out}}
-@keyframes hl{from{box-shadow:0 0 0 2px #111,0 0 0 10px var(--pen)}to{box-shadow:0 0 0 2px #111,0 0 0 0 transparent}}
+@keyframes hl{from{outline:6px solid var(--hi)}to{outline:6px solid transparent}}
 </style>
 </head>
 <body>
@@ -149,7 +149,7 @@ footer p{max-width:80ch;margin:0 0 8px}
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="demo">
    <div class="src" id="src"></div>
-   <div class="arrow" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 22h28M24 11l11 11-11 11" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <div class="arrow" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 22h28M24 11l11 11-11 11" fill="none" stroke="#F1ECD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
    <div class="out" id="out" role="tabpanel" aria-live="polite"></div>
   </div>
   <p class="note" data-t="note"></p>
@@ -208,6 +208,9 @@ footer p{max-width:80ch;margin:0 0 8px}
 <script>
 {
 const EX=[
+ {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},g:'G1.1',
+  ref:"Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.",
+  cite:['(Cottrell, 2019, p. 12)','Cottrell (2019)'],chk:0},
  {id:'x',inp:'link',mock:'tw',type:{en:'Post on X',es:'Publicación en X',de:'Beitrag auf X'},g:'G26.2',
   ref:"Robinson, N. (2023) 'Is it me or is the news world spinning faster these days?' [X] 25 June. Available at: https://twitter.com/bbcnickrobinson/status/1672870705334034433 (Accessed: 17 May 2024).",
   cite:['(Robinson, 2023)','Robinson (2023)'],chk:0},
@@ -217,9 +220,6 @@ const EX=[
  {id:'ai',inp:'shot',mock:'chat',type:{en:'Generative AI, private chat',es:'IA generativa, chat privado',de:'Generative KI, privater Chat'},g:'G33.1',
   ref:"OpenAI (2024) ChatGPT response to John Stephens, 2 April.",
   cite:['(OpenAI, 2024)','ChatGPT (OpenAI, 2024)'],chk:'ai'},
- {id:'book',inp:'photo',mock:'book',type:{en:'Book',es:'Libro',de:'Buch'},g:'G1.1',
-  ref:"Cottrell, S. (2019) <i>The study skills handbook</i>. 5th edn. Red Globe Press.",
-  cite:['(Cottrell, 2019, p. 12)','Cottrell (2019)'],chk:0},
  {id:'doi',inp:'file',mock:'pdf',type:{en:'Journal article with DOI',es:'Artículo de revista con DOI',de:'Zeitschriftenartikel mit DOI'},g:'G2.1',
   ref:"Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', <i>Social Marketing Quarterly</i>, 25(4), pp. 275–290. Available at: https://doi.org/10.1177/1524500419882391",
   cite:['(Larson and Farac, 2019)','Larson and Farac (2019)'],chk:0},
