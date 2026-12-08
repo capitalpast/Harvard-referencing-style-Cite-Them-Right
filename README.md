@@ -6,16 +6,37 @@ Rules and a Claude skill that turn a **file, link, photo or copied text** into a
 
 | File | Purpose |
 |---|---|
-| [`skill/harvard-cite-them-right-aru/SKILL.md`](skill/harvard-cite-them-right-aru/SKILL.md) | Claude skill: workflow, global rules, templates and examples for about 70 source types with CTR 13 section numbers, legacy-style check, output format |
+| [`skills/cite/SKILL.md`](skills/cite/SKILL.md) | Claude skill (`harvard-ish:cite`): workflow, global rules, templates and examples for about 70 source types with CTR 13 section numbers, legacy-style check, output format |
+| [`.claude-plugin/`](.claude-plugin/) | Plugin manifest and marketplace file for Claude Code |
 | [`project-instructions.md`](project-instructions.md) | Short version to paste into a Claude project as project instructions |
 | [`docs/tests/`](docs/tests/) | Test runs with 47 sources (books, social media, AI, images, film, archives, maps …) checked against the 13th-edition book |
 | [`docs/recherche-bericht-ctr-13-aru.md`](docs/recherche-bericht-ctr-13-aru.md) | Earlier research report from university guides: ARU guidance, changes from the 12th to the 13th edition, sources |
 | [`docs/research-notes/`](docs/research-notes/) | Raw research notes by topic |
 
+## Installation
+
+**Claude Code (as a plugin):** in a Claude Code session, run:
+
+```
+/plugin marketplace add capitalpast/Harvard-referencing-style-Cite-Them-Right
+/plugin install harvard-ish@harvard-ish
+```
+
+With Claude Code 2.1.275 or later, one step is enough:
+
+```
+/plugin install harvard-ish --marketplace capitalpast/Harvard-referencing-style-Cite-Them-Right
+```
+
+The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Get updates with `/plugin marketplace update harvard-ish`.
+
+**Try it without installing:** clone this repository and start `claude --plugin-dir .` in its folder.
+
+**Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the text from `project-instructions.md` into a Claude project's instructions.
+
 ## How to use it
 
-1. **As a skill:** save the skill in Claude (Settings → Skills). Then paste into a chat: "Harvard reference please" plus a link, PDF, photo of the title page or copied text.
-2. **As a project:** create a Claude project and paste the text from `project-instructions.md` as project instructions.
+Paste into a chat "Harvard reference please" plus a link, PDF, photo of the title page or copied text. Several sources at once give you a sorted reference list.
 
 Claude replies with the source type, the reference-list entry, the in-text citation and a list of missing or uncertain details.
 
@@ -30,6 +51,16 @@ Claude replies with the source type, the reference-list entry, the in-text citat
 ## Notes
 
 The skill was checked against the 13th-edition book (Pears and Shields, 2025). Templates marked ⚠ (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online (ARU login).
+
+## Privacy
+
+Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+
+Questions: open an issue at https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right/issues.
+
+## Disclaimer
+
+Independent project. Not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. "Harvard" here names the author-date referencing style. Always check your module guide, and treat Cite Them Right Online or the book as the final word.
 
 ## Sources
 
