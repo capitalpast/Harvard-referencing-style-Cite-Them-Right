@@ -1,6 +1,6 @@
 ---
-name: harvard-cite-them-right-aru
-description: Turn any pasted file, link, photo or copied text into a Cite Them Right (13th edn) Harvard reference as used at Anglia Ruskin University: in-text citation plus reference-list entry.
+name: cite
+description: Turns any pasted file, link, photo, screenshot or copied text into a Harvard reference in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University (ARU): reference-list entry plus in-text citation. Use when a source should be referenced in Harvard / Cite Them Right style, when a reference list or bibliography entry is needed, or when an old "ARU Harvard" or 12th-edition entry should be corrected.
 ---
 
 # Harvard referencing – Cite Them Right (13th edn, 2025) as used at Anglia Ruskin University

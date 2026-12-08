@@ -117,6 +117,7 @@ ins{text-decoration:none;color:var(--pen);font-family:Archivo,sans-serif;font-we
 .get{background:var(--robe);color:var(--ant)}
 .getGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
 .get h2{color:#d4848f}
+.get code{font:14px ui-monospace,Menlo,Consolas,monospace;background:rgba(255,255,255,.08);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
 .get ol{margin:0;padding-left:1.3em;display:grid;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--pap);color:var(--red);font-weight:700;text-decoration:none;margin-top:22px}
 .who{border:2px solid var(--vio);border-radius:14px;padding:20px}
@@ -268,7 +269,7 @@ en:{brand:'Harvard CTR13 skill for Claude',h1:'Paste a source. Get the Harvard r
  howH:'It doesn’t guess',howSub:'The skill reads what is actually there and tells you what is not.',
  steps:[['Reads the source','DOIs, page metadata, the title page or copyright page of a photo, the header of a PDF.'],['Picks the source type','A journal article read online with a DOI stays a journal article. You cite what you saw.'],['Fills the template','Sentence-case titles, en dashes in page ranges, today’s access date, italics marked for Word.'],['Flags the gaps','Missing data is marked <code>[MISSING: year]</code> or <code>[CHECK: date]</code>, never invented.']],
  getH:'Use it in Claude',
- get:['Download the skill folder from GitHub (MIT licence, free).','Add it in Claude under your skill settings, or paste the short project instructions into a Claude project.','Write “Harvard reference please” and paste your link, file, photo or text. Several sources at once give you a sorted reference list.'],
+ get:['In Claude Code, install the plugin: <code>/plugin install harvard-ish --marketplace capitalpast/Harvard-referencing-style-Cite-Them-Right</code> (MIT licence, free).','In the Claude app, upload the <code>skills/cite</code> folder from GitHub under your skill settings, or paste the short project instructions into a Claude project.','Write “Harvard reference please” and paste your link, file, photo or text. Several sources at once give you a sorted reference list.'],
  getBtn:'Get it on GitHub',
  whoH:'Made for students',whoP:'Built for universities that use Cite Them Right Harvard, for example Anglia Ruskin University (ARU), and tested against the printed 13th edition.',whoP2:'Explanations come in your language. The references stay in English, as your marker expects.',
  disc:'Independent tool. Not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. “Harvard” here names the author-date referencing style. Always check your module guide, and treat Cite Them Right Online or the book as the final word.',
@@ -297,7 +298,7 @@ es:{brand:'Skill Harvard CTR13 para Claude',h1:'Pega una fuente. Obtén la refer
  howH:'No adivina',howSub:'El skill lee lo que realmente hay y te dice lo que falta.',
  steps:[['Lee la fuente','DOI, metadatos de la página, la portada o la página de créditos en una foto, la cabecera de un PDF.'],['Elige el tipo de fuente','Un artículo leído en línea con DOI sigue siendo un artículo de revista. Citas lo que viste.'],['Rellena la plantilla','Títulos en minúscula inicial, guion medio en rangos de páginas, fecha de acceso de hoy, cursivas marcadas para Word.'],['Señala los huecos','Los datos que faltan se marcan como <code>[MISSING: year]</code> o <code>[CHECK: date]</code>, nunca se inventan.']],
  getH:'Úsalo en Claude',
- get:['Descarga la carpeta del skill desde GitHub (licencia MIT, gratis).','Añádela en Claude desde los ajustes de skills, o pega las instrucciones breves en un proyecto de Claude.','Escribe «Harvard reference please» y pega tu enlace, archivo, foto o texto. Con varias fuentes obtienes una lista de referencias ordenada.'],
+ get:['En Claude Code, instala el plugin: <code>/plugin install harvard-ish --marketplace capitalpast/Harvard-referencing-style-Cite-Them-Right</code> (licencia MIT, gratis).','En la app de Claude, sube la carpeta <code>skills/cite</code> de GitHub en los ajustes de skills, o pega las instrucciones breves en un proyecto de Claude.','Escribe «Harvard reference please» y pega tu enlace, archivo, foto o texto. Con varias fuentes obtienes una lista de referencias ordenada.'],
  getBtn:'Descárgalo en GitHub',
  whoH:'Pensado para estudiantes',whoP:'Creado para universidades que usan Cite Them Right Harvard, por ejemplo Anglia Ruskin University (ARU), y probado con la 13.ª edición impresa.',whoP2:'Las explicaciones llegan en tu idioma. Las referencias se quedan en inglés, como espera quien corrige.',
  disc:'Herramienta independiente. Sin relación con Bloomsbury Publishing, los autores de Cite Them Right, la Universidad de Harvard ni ninguna otra universidad, y sin su respaldo. «Harvard» designa aquí el estilo de citas autor-fecha. Consulta siempre la guía de tu asignatura; Cite Them Right Online o el libro tienen la última palabra.',
@@ -326,7 +327,7 @@ de:{brand:'Harvard-CTR13-Skill für Claude',h1:'Quelle einfügen. Harvard-Angabe
  howH:'Er rät nicht',howSub:'Der Skill liest, was wirklich da ist, und sagt dir, was fehlt.',
  steps:[['Liest die Quelle','DOIs, Metadaten der Seite, Titelseite oder Impressum auf einem Foto, den Kopf eines PDFs.'],['Wählt den Quellentyp','Ein online gelesener Artikel mit DOI bleibt ein Zeitschriftenartikel. Zitiert wird, was du gesehen hast.'],['Füllt die Vorlage','Titel in Satzschreibung, Halbgeviertstrich bei Seitenbereichen, heutiges Zugriffsdatum, Kursives für Word markiert.'],['Markiert Lücken','Fehlendes wird als <code>[MISSING: year]</code> oder <code>[CHECK: date]</code> markiert, nie erfunden.']],
  getH:'In Claude nutzen',
- get:['Den Skill-Ordner von GitHub laden (MIT-Lizenz, kostenlos).','In Claude in den Skill-Einstellungen hinzufügen, oder die kurzen Projektanweisungen in ein Claude-Projekt kopieren.','„Harvard reference please“ schreiben und Link, Datei, Foto oder Text einfügen. Mehrere Quellen auf einmal ergeben ein sortiertes Literaturverzeichnis.'],
+ get:['In Claude Code das Plugin installieren: <code>/plugin install harvard-ish --marketplace capitalpast/Harvard-referencing-style-Cite-Them-Right</code> (MIT-Lizenz, kostenlos).','In der Claude-App den Ordner <code>skills/cite</code> von GitHub in den Skill-Einstellungen hochladen, oder die kurzen Projektanweisungen in ein Claude-Projekt kopieren.','„Harvard reference please“ schreiben und Link, Datei, Foto oder Text einfügen. Mehrere Quellen auf einmal ergeben ein sortiertes Literaturverzeichnis.'],
  getBtn:'Auf GitHub holen',
  whoH:'Für Studierende gemacht',whoP:'Gebaut für Hochschulen, die Cite Them Right Harvard verwenden, etwa die Anglia Ruskin University (ARU), und an der gedruckten 13. Auflage getestet.',whoP2:'Erklärungen kommen in deiner Sprache. Die Angaben selbst bleiben englisch, wie es die Korrektur erwartet.',
  disc:'Unabhängiges Werkzeug. Keine Verbindung zu und keine Empfehlung durch Bloomsbury Publishing, die Autoren von Cite Them Right, die Harvard University oder eine andere Hochschule. „Harvard“ bezeichnet hier den Autor-Jahr-Zitierstil. Prüfe immer den Leitfaden deines Moduls; maßgeblich sind Cite Them Right Online oder das Buch.',
@@ -356,7 +357,7 @@ function render(){
  $('groups').innerHTML=t.groups.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(r=>`<li${r[2]?' class="new"':''}><span>${esc(r[0])}</span><em>${esc(r[1])}</em></li>`).join('')}</ul></div>`).join('');
  $('fixes').innerHTML=t.fixes.map(f=>`<li><code>${esc(f[0])}</code><span>${esc(f[1])}</span></li>`).join('');
  $('steps').innerHTML=t.steps.map(s=>`<div class="step"><h3>${esc(s[0])}</h3><p>${s[1]}</p></div>`).join('');
- $('getSteps').innerHTML=t.get.map(s=>`<li>${esc(s)}</li>`).join('');
+ $('getSteps').innerHTML=t.get.map(s=>`<li>${s}</li>`).join('');
  renderDemo();
 }
 function setLang(l){if(!T[l])return;L=l;try{localStorage.setItem('ctrLang',l)}catch(_){}if(location.hash!=='#'+l)history.replaceState(null,'','#'+l);render()}
