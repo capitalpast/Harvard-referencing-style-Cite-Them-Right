@@ -7,8 +7,8 @@
     "name": "capitalpast",
     "url": "https://github.com/capitalpast"
   },
-  "homepage": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right",
-  "repository": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right",
+  "homepage": "https://github.com/capitalpast/harvard-ish",
+  "repository": "https://github.com/capitalpast/harvard-ish",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
@@ -20,7 +20,7 @@
     "anglia-ruskin",
     "academic-writing"
   ],
-  "privacyPolicyUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right#privacy",
-  "supportUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right/issues",
-  "documentationUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right#readme"
+  "privacyPolicyUrl": "https://github.com/capitalpast/harvard-ish#privacy",
+  "supportUrl": "https://github.com/capitalpast/harvard-ish/issues",
+  "documentationUrl": "https://github.com/capitalpast/harvard-ish#readme"
 }

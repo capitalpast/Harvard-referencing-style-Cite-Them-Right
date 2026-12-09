@@ -11,7 +11,7 @@ It covers about 70 source types: books, ebooks, chapters, journal, newspaper and
 
 ## Installation
 
-**Claude Code (as a plugin):** add this repository, `capitalpast/Harvard-referencing-style-Cite-Them-Right`, as a plugin marketplace and install the plugin `harvard-ish` from it. Claude Code's own guide explains the steps: [Discover and install plugins](https://code.claude.com/docs/en/plugins/install).
+**Claude Code (as a plugin):** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and install the plugin `harvard-ish` from it. Claude Code's own guide explains the steps: [Discover and install plugins](https://code.claude.com/docs/en/plugins/install).
 
 The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
@@ -94,7 +94,7 @@ project-instructions.md                     Short version for a Claude project's
 
 Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, the skill tells Claude to look it up with Claude's own web tools, as it would without the plugin: the link itself, `doi.org` and the Crossref API (`api.crossref.org`) for DOIs, and the Open Library API (`openlibrary.org`) for ISBNs. Only the link, DOI or ISBN is sent in these lookups, and only when Claude's web tools are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
 
-Questions: open an issue at https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right/issues.
+Questions: open an issue at https://github.com/capitalpast/harvard-ish/issues.
 
 ## Disclaimer
 
