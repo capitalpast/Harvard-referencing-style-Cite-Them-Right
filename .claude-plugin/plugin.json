@@ -1,14 +1,14 @@
 {
   "name": "harvard-ish",
   "displayName": "Harvard-ish",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Harvard references in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University, from files, links, photos, screenshots or copied text: reference-list entry plus in-text citation. Independent project, not affiliated with Bloomsbury Publishing or any university.",
   "author": {
     "name": "capitalpast",
     "url": "https://github.com/capitalpast"
   },
-  "homepage": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right",
-  "repository": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right",
+  "homepage": "https://github.com/capitalpast/harvard-ish",
+  "repository": "https://github.com/capitalpast/harvard-ish",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
@@ -20,7 +20,7 @@
     "anglia-ruskin",
     "academic-writing"
   ],
-  "privacyPolicyUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right#privacy",
-  "supportUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right/issues",
-  "documentationUrl": "https://github.com/capitalpast/Harvard-referencing-style-Cite-Them-Right#readme"
+  "privacyPolicyUrl": "https://github.com/capitalpast/harvard-ish#privacy",
+  "supportUrl": "https://github.com/capitalpast/harvard-ish/issues",
+  "documentationUrl": "https://github.com/capitalpast/harvard-ish#readme"
 }
