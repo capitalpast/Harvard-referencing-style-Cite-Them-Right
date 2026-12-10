@@ -1,30 +1,30 @@
 # Harvard-ish – Cite Them Right Harvard references for Claude
 
-*Independent project, not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university. See [Disclaimer](#disclaimer).*
+*Independent project, not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university.*
 
-A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into a correct **Harvard reference in Cite Them Right style**, following the 13th edition (Pears and Shields, 2025), as required at **Anglia Ruskin University (ARU)** and other universities that use Cite Them Right:
+A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into a correct **Harvard reference in Cite Them Right style**, following the 13th edition (Pears and Shields, 2025), as required at **Anglia Ruskin University (ARU)** and other universities that use Cite Them Right:
 
 - **Reference list entry**, ready to paste
 - **In-text citation**, parenthetical and narrative
 
-It covers about 70 source types: books, ebooks, chapters, journal, newspaper and magazine articles, reports, theses, web pages, blogs, Wikipedia, datasets, maps, software, social media (X, Instagram, TikTok, Reddit, LinkedIn …), YouTube, films, TV, podcasts, music, images and artworks, graffiti, archive material, lectures, emails, interviews, UK and EU law, sacred texts, manga, leaflets, and generative AI. It also corrects entries in the retired "ARU Harvard" style or older editions.
+It covers about 70 source types: books, ebooks, chapters, journal, newspaper and magazine articles, reports, theses, online pages, blogs, Wikipedia, datasets, maps, software, social media (X, Instagram, TikTok, Reddit, LinkedIn …), YouTube, films, TV, podcasts, music, images and artworks, graffiti, archive material, lectures, emails, interviews, UK and EU law, sacred texts, manga, leaflets, and generative AI. It also corrects entries in the retired "ARU Harvard" style or older editions.
 
-## Installation
+## Getting started
 
-**Claude Code (as a plugin):** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and install the plugin `harvard-ish` from it. Claude Code's own guide explains the steps: [Discover and install plugins](https://code.claude.com/docs/en/plugins/install).
+**Claude directory:** once listed, add Harvard-ish from the plugin directory in Claude.
 
-The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
+**Claude Code:** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-**Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the text from [`project-instructions.md`](project-instructions.md) into a Claude project's instructions.
+**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
 Give Claude a source, for example:
 
-- "Harvard reference please: https://doi.org/10.1177/1524500419882391"
+- "Harvard reference please: DOI 10.5555/rme.2019.0254"
 - a photo of a book's title page plus "page 12"
 - a PDF file
-- a link to a TikTok video or a YouTube video with a timestamp
+- the online address of a TikTok video, or a YouTube video with a timestamp
 - an old entry in "ARU Harvard" style to correct
 
 Several sources at once give you a sorted reference list. Claude replies with the source type, the reference list entry, the in-text citation and a list of missing or uncertain details.
@@ -33,24 +33,26 @@ Example output for a journal article:
 
 ```
 Source type:     Journal article with DOI (G2.1)
-Reference list:  Larson, R.B. and Farac, J.M. (2019) 'Profiling green consumers', Social Marketing Quarterly, 25(4), pp. 275–290. Available at: https://doi.org/10.1177/1524500419882391
-In text:         (Larson and Farac, 2019) · narrative: Larson and Farac (2019)
+Reference list:  Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', Review of Maritime Economics, 25(4), pp. 275–290. Available at: [full DOI]
+In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019)
 ```
 
-In the reference list, *Social Marketing Quarterly* is italic. Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them.
+(An invented example source. In the reference list, *Review of Maritime Economics* is italic, and the DOI is written out in full.)
+
+Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them.
 
 ## What the plugin does
 
-The plugin contains one skill (instructions for Claude) and no code, hooks or MCP servers. It sends nothing anywhere by itself. When you give it a link, DOI or ISBN, Claude may look it up with its normal web tools to complete the reference.
+The plugin contains one skill (instructions for Claude) and no code, hooks or MCP servers. It sends nothing anywhere by itself. When you give it an online address, DOI or ISBN, Claude may open that page, the DOI resolver or a library catalogue with its normal web tools to complete the reference.
 
 ## Sources
 
 1. Pears, R. and Shields, G. (2025) *Cite them right: the essential referencing guide*. 13th edn. Bloomsbury Academic.
-2. [Cite Them Right Online](https://www.citethemrightonline.com/) (updated to the 13th edition on 31 July 2025)
-3. Anglia Ruskin University: [Harvard referencing (CTR)](https://anglia.libguides.com/harvardctr/home) · [Library: Cite Them Right](https://library.aru.ac.uk/referencing/ctr.html) · [ARU Harvard vs CTR](https://libweb.anglia.ac.uk/referencing/ctrcompare.html) · [Referencing AI](https://anglia.libguides.com/AI/Referencing)
-4. The Open University: [Quick guide to Harvard referencing (Cite Them Right)](https://university.open.ac.uk/library/referencing-and-plagiarism/quick-guide-to-harvard-referencing-cite-them-right)
+2. Cite Them Right Online (updated to the 13th edition on 31 July 2025)
+3. Anglia Ruskin University Library – Harvard referencing (Cite Them Right), ARU Harvard vs Cite Them Right, Referencing AI
+4. The Open University – Quick guide to Harvard referencing (Cite Them Right)
 
-The research report, the raw research notes, the test runs and the promo page live in the companion repository [capitalpast/harvard-ish-site](https://github.com/capitalpast/harvard-ish-site) (research report in German, notes and tests in English).
+The rulebook and the promo page live in the companion repository capitalpast/harvard-ish-site on GitHub.
 
 ## Checked against the 13th edition
 
@@ -58,50 +60,46 @@ The skill was tested with 47 sources against the printed 13th edition (December 
 
 | Rule | Result | CTR 13 |
 |---|---|---|
-| Place of publication omitted | `Red Globe Press.`, not `London: Red Globe Press.`; kept only for early printed books without a publisher | G1.1, G1.11 |
-| Titles of works in sentence case | `*The study skills handbook*`; journals and newspapers keep title case | G1.1, G2.1 |
-| 4 or more authors | `Wong, A. et al.` and `(Wong et al., 2015)`, *et al.* in italics | G1.1 |
-| Online sources | `Available at: URL (Accessed: 3 December 2026).`, no `[online]`, no angle brackets | G24.1 |
-| DOI | full `https://doi.org/…` link, no access date, no final full stop | G2.1 |
-| Paragraph and timestamp locators | `(Lomotey, 2018, para. 4)`, `(TED, 2024, 15:50)` | G22.4 |
-| Streaming services | `Available at: Netflix (Accessed: …)` instead of a URL | G22.3 |
+| Place of publication omitted | `Brightwater Books.`, not `London: Brightwater Books.`; kept only for early printed books without a publisher | G1.1, G1.11 |
+| Titles of works in sentence case | `*Reading the coastline: a field guide*`; journals and newspapers keep title case | G1.1, G2.1 |
+| 4 or more authors | `Moriyama, A. et al.` and `(Moriyama et al., 2020)`, *et al.* in italics | G1.1 |
+| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets | G24.1 |
+| DOI | the full DOI address, no access date, no final full stop | G2.1 |
+| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbor Light Museum, 2024, 15:50)` | G22.4 |
+| Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address | G22.3 |
 | Social media | post text in quotation marks, platform in square brackets: `[X]`, `[TikTok]`, `[Instagram]` | G26.2 |
-| Generative AI, private chat | `OpenAI (2024) ChatGPT response to John Stephens, 2 April.` | G33.1 |
-| AI content from a shared link, images, code, video | prompt and link in the entry | G33.3 |
+| Generative AI, private chat | `OpenAI (2024) ChatGPT response to Ines Marr, 2 April.` | G33.1 |
+| AI content from a share page: text, images, code, video | prompt and online address in the entry | G33.3 |
 | Sacred texts | title not italic, chapter and verse as the locator | G1.12 |
 | Manga and graphic novels | roles in brackets, `(4 vols)` | G1.13 |
-| Graffiti, stock images, infographics | `[Graffiti]`, `[Microsoft stock image]` without a URL, `[Infographic]` | G19.8, G19.10, G19.14 |
+| Graffiti, stock images, infographics | `[Graffiti]`, `[Microsoft stock image]` without an online address, `[Infographic]` | G19.8, G19.10, G19.14 |
 | Leaflets and museum display boards | own templates | G25.3, G25.5 |
 
 Templates marked ⚠ in the skill (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online.
 
 ## Repository layout
 
-```
-.claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon path)
-.claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
-skills/cite/SKILL.md                        The skill (rules, templates, workflow)
-project-instructions.md                     Short version for a Claude project's instructions
-```
+- The plugin manifest (name, version, author, icon) and the marketplace catalog, in the hidden plugin folder at the repository root. This repository is also its own marketplace.
+- `skills/cite/SKILL.md`: the skill (rules, templates, workflow).
 
 ## Releasing a new version
 
 1. Change the skill.
-2. Increase `version` in `.claude-plugin/plugin.json` (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
-3. Run `claude plugin validate --strict .` and merge into `main`.
+2. Increase the version number in the plugin manifest (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
+3. Validate the plugin and merge into `main`.
 
 ## Privacy
 
-Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, the skill tells Claude to look it up with Claude's own web tools, as it would without the plugin: the link itself, `doi.org` and the Crossref API (`api.crossref.org`) for DOIs, and the Open Library API (`openlibrary.org`) for ISBNs. Only the link, DOI or ISBN is sent in these lookups, and only when Claude's web tools are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, the skill tells Claude to look it up with Claude's own web tools, as it would without the plugin: the page itself, the DOI resolver and the Crossref metadata service for DOIs, and a library catalogue such as Open Library for ISBNs. Only the online address, DOI or ISBN is sent in these lookups, and only when Claude's web tools are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use.
 
-Questions: open an issue at https://github.com/capitalpast/harvard-ish/issues.
+Questions: open an issue in this repository on GitHub.
 
 ## Disclaimer
 
-This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book beyond short rule summaries and examples with section references; for authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
+This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book: the rules are summarised in our own words with section references, and all example references are invented (persons, works, publishers, DOIs and online addresses). For authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
 
 References generated with this plugin can contain errors. Check them against the source and any requirements of your institution.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT.
