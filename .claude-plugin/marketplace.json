@@ -2,14 +2,13 @@
   "name": "harvard-ish",
   "description": "Cite Them Right Harvard references for Claude Code",
   "owner": {
-    "name": "capitalpast",
-    "url": "https://github.com/capitalpast"
+    "name": "capitalpast"
   },
   "plugins": [
     {
       "name": "harvard-ish",
       "source": "./",
-      "description": "Harvard references in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University, from files, links, photos, screenshots or copied text: reference-list entry plus in-text citation. Independent project, not affiliated with Bloomsbury Publishing or any university.",
+      "description": "Harvard references in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University: reference-list entry plus in-text citation for books, articles, social media, film, art, archives and AI output. Independent project, not affiliated with Bloomsbury Publishing or any university.",
       "category": "productivity"
     }
   ]
