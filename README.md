@@ -66,10 +66,10 @@ The skill was tested with 111 sources against the printed 13th edition (December
 | Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets | G24.1 |
 | DOI | the full DOI address, no access date, no final full stop; articles in press keep the access date | G2.1, G2.2 |
 | Newspaper article with no author | the newspaper comes first: `*The Northfield Courier* (2024a) 'Title', 1 June, p. 7.` | G2.7 |
-| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 15:50)` | G22.4 |
+| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 07:25)` | G22.4 |
 | Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address | G22.3 |
 | Social media | post text in quotation marks, platform in square brackets: `[X]`, `[TikTok]`, `[Instagram]` | G26.2 |
-| Generative AI, private chat | `OpenAI (2024) ChatGPT response to Ines Marr, 2 April.` | G33.1 |
+| Generative AI, private chat | `Anthropic (2026) Claude response to Ines Marr, 17 February.` | G33.1 |
 | AI content from a share page: text, images, code, video | prompt and online address in the entry | G33.3 |
 | Sacred texts | title not italic, chapter and verse as the locator | G1.12 |
 | Manga and graphic novels | roles in brackets, `(4 vols)` | G1.13 |
@@ -77,7 +77,7 @@ The skill was tested with 111 sources against the printed 13th edition (December
 | Leaflets and museum display boards | own templates | G25.3, G25.5 |
 | Cases, Hansard, bills, EU and UN documents | case name in quotation marks, Hansard volume and column | G10–G13 |
 | Reviews, live performances, presentation slides | `Review of *…*`, `[Venue, city. Day Month]`, `[Presentation slides]` | G5, G20, G7.5 |
-| Unpublished and confidential documents | `Unpublished.`, anonymised `[Placement hospital]` | G29–G31 |
+| Unpublished and confidential documents | `Unpublished.`, anonymised `[Placement care home]` | G29–G31 |
 
 Templates marked ⚠ in the skill (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online.
 
@@ -100,7 +100,7 @@ Questions: open an issue in this repository on GitHub.
 
 ## Disclaimer
 
-This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book: the rules are summarised in our own words with section references, and all example references are invented (persons, works, publishers, DOIs and online addresses). For authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
+This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book: the rules are summarised in our own words with section references, and all example references are invented (persons, works, publishers, dates, numbers, DOIs and online addresses). For authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
 
 References generated with this plugin can contain errors. Check them against the source and any requirements of your institution.
 
