@@ -32,7 +32,7 @@ Several sources at once give you a sorted reference list. Claude replies with th
 Example output for a journal article:
 
 ```
-Source type:     Journal article with DOI (G2.1)
+Source type:     Journal article with DOI
 Reference list:  Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', Review of Maritime Economics, 25(4), pp. 275–290. Available at: [full DOI]
 In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019)
 ```
@@ -56,28 +56,28 @@ The rulebook and the promo page live in the companion repository capitalpast/har
 
 ## Checked against the 13th edition
 
-The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. Section numbers refer to Section G (Harvard) of the book.
+The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types.
 
-| Rule | Result | CTR 13 |
-|---|---|---|
-| Place of publication omitted | `Brightwater Books.`, not `London: Brightwater Books.`; kept only for early printed books without a publisher | G1.1, G1.11 |
-| Titles of works in sentence case | `*Reading the coastline: a field guide*`; journals and newspapers keep title case | G1.1, G2.1 |
-| 4 or more authors | `Moriyama, A. et al.` and `(Moriyama et al., 2020)`, *et al.* in italics | G1.1 |
-| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets | G24.1 |
-| DOI | the full DOI address, no access date, no final full stop; articles in press keep the access date | G2.1, G2.2 |
-| Newspaper article with no author | the newspaper comes first: `*The Northfield Courier* (2024a) 'Title', 1 June, p. 7.` | G2.7 |
-| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 07:25)` | G22.4 |
-| Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address | G22.3 |
-| Social media | post text in quotation marks, platform in square brackets: `[X]`, `[TikTok]`, `[Instagram]` | G26.2 |
-| Generative AI, private chat | `Anthropic (2026) Claude response to Ines Marr, 17 February.` | G33.1 |
-| AI content from a share page: text, images, code, video | prompt and online address in the entry | G33.3 |
-| Sacred texts | title not italic, chapter and verse as the locator | G1.12 |
-| Manga and graphic novels | roles in brackets, `(4 vols)` | G1.13 |
-| Graffiti, stock images, infographics | `[Graffiti]`, `[Microsoft stock image]` without an online address, `[Infographic]` | G19.8, G19.10, G19.14 |
-| Leaflets and museum display boards | own templates | G25.3, G25.5 |
-| Cases, Hansard, bills, EU and UN documents | case name in quotation marks, Hansard volume and column | G10–G13 |
-| Reviews, live performances, presentation slides | `Review of *…*`, `[Venue, city. Day Month]`, `[Presentation slides]` | G5, G20, G7.5 |
-| Unpublished and confidential documents | `Unpublished.`, anonymised `[Placement care home]` | G29–G31 |
+| Rule | Result |
+|---|---|
+| Place of publication omitted | `Brightwater Books.`, not `London: Brightwater Books.`; kept only for early printed books without a publisher |
+| Titles of works in sentence case | `*Reading the coastline: a field guide*`; journals and newspapers keep title case |
+| 4 or more authors | `Moriyama, A. et al.` and `(Moriyama et al., 2020)`, *et al.* in italics |
+| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets |
+| DOI | the full DOI address, no access date, no final full stop; articles in press keep the access date |
+| Newspaper article with no author | the newspaper comes first: `*The Northfield Courier* (2024a) 'Title', 1 June, p. 7.` |
+| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 07:25)` |
+| Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address |
+| Social media | post text in quotation marks, platform in square brackets: `[X]`, `[TikTok]`, `[Instagram]` |
+| Generative AI, private chat | `Anthropic (2026) Claude response to Ines Marr, 17 February.` |
+| AI content from a share page: text, images, code, video | prompt and online address in the entry |
+| Sacred texts | title not italic, chapter and verse as the locator |
+| Manga and graphic novels | roles in brackets, `(4 vols)` |
+| Graffiti, stock images, infographics | `[Graffiti]`, `[Microsoft stock image]` without an online address, `[Infographic]` |
+| Leaflets and museum display boards | own templates |
+| Cases, Hansard, bills, EU and UN documents | case name in quotation marks, Hansard volume and column |
+| Reviews, live performances, presentation slides | `Review of *…*`, `[Venue, city. Day Month]`, `[Presentation slides]` |
+| Unpublished and confidential documents | `Unpublished.`, anonymised `[Placement care home]` |
 
 Templates marked ⚠ in the skill (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online.
 
@@ -100,7 +100,7 @@ Questions: open an issue in this repository on GitHub.
 
 ## Disclaimer
 
-This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book: the rules are summarised in our own words with section references, and all example references are invented (persons, works, publishers, dates, numbers, DOIs and online addresses). For authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
+This is an independent project. It is not affiliated with, endorsed by or sponsored by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. "Harvard" here names the author-date referencing style, and "Cite Them Right" is used only to describe the version of that style the plugin follows. The plugin contains no text from the book: the rules are summarised in our own words, and all example references are invented (persons, works, publishers, dates, numbers, DOIs and online addresses). For authoritative guidance, consult Cite Them Right Online or the book itself, and always check your module guide.
 
 References generated with this plugin can contain errors. Check them against the source and any requirements of your institution.
 
