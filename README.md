@@ -56,7 +56,7 @@ The rulebook and the promo page live in the companion repository capitalpast/har
 
 ## Checked against the 13th edition
 
-The skill was tested with 47 sources against the printed 13th edition (December 2026). Section numbers refer to Section G (Harvard) of the book.
+The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. Section numbers refer to Section G (Harvard) of the book.
 
 | Rule | Result | CTR 13 |
 |---|---|---|
@@ -64,8 +64,9 @@ The skill was tested with 47 sources against the printed 13th edition (December 
 | Titles of works in sentence case | `*Reading the coastline: a field guide*`; journals and newspapers keep title case | G1.1, G2.1 |
 | 4 or more authors | `Moriyama, A. et al.` and `(Moriyama et al., 2020)`, *et al.* in italics | G1.1 |
 | Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets | G24.1 |
-| DOI | the full DOI address, no access date, no final full stop | G2.1 |
-| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbor Light Museum, 2024, 15:50)` | G22.4 |
+| DOI | the full DOI address, no access date, no final full stop; articles in press keep the access date | G2.1, G2.2 |
+| Newspaper article with no author | the newspaper comes first: `*The Northfield Courier* (2024a) 'Title', 1 June, p. 7.` | G2.7 |
+| Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 15:50)` | G22.4 |
 | Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address | G22.3 |
 | Social media | post text in quotation marks, platform in square brackets: `[X]`, `[TikTok]`, `[Instagram]` | G26.2 |
 | Generative AI, private chat | `OpenAI (2024) ChatGPT response to Ines Marr, 2 April.` | G33.1 |
@@ -74,6 +75,9 @@ The skill was tested with 47 sources against the printed 13th edition (December 
 | Manga and graphic novels | roles in brackets, `(4 vols)` | G1.13 |
 | Graffiti, stock images, infographics | `[Graffiti]`, `[Microsoft stock image]` without an online address, `[Infographic]` | G19.8, G19.10, G19.14 |
 | Leaflets and museum display boards | own templates | G25.3, G25.5 |
+| Cases, Hansard, bills, EU and UN documents | case name in quotation marks, Hansard volume and column | G10–G13 |
+| Reviews, live performances, presentation slides | `Review of *…*`, `[Venue, city. Day Month]`, `[Presentation slides]` | G5, G20, G7.5 |
+| Unpublished and confidential documents | `Unpublished.`, anonymised `[Placement hospital]` | G29–G31 |
 
 Templates marked ⚠ in the skill (for example comments on social media posts) have no example in the book and should be checked in Cite Them Right Online.
 
