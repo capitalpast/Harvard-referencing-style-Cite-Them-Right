@@ -190,7 +190,7 @@ Cite what you saw, in the format you saw it: the original in a gallery, a reprod
 | Artwork seen in person: painting, sculpture, monument | `Artist (Year) *Title* [Medium]. Location (Viewed: date).` | Ehrenberg, C. (1829) *The storm at Gull Point* [Painting]. Harbour Light Museum, Northfield (Viewed: 4 August 2025). |
 | Artwork viewed online | `Artist (Year) *Title* [Medium]. Available at: online address (Accessed: date).` | Haddad, S. (1962) *Harbour at dusk* [Oil on canvas]. Available at: [online address] (Accessed: 10 January 2025). |
 | Digital art / NFT | `Artist (Year) *Title* [Digital art]. Available at: online address (Accessed: date).` | Marr, I. (2021) *Blue lantern* [Digital art]. Available at: [online address] (Accessed: 19 January 2025). |
-| Exhibition | `*Title* (Year) [Exhibition]. Venue, city. Dates.` – known artist: `Artist (Year) *Title* [Exhibition or Online exhibition]. Venue. Dates. [Available at …]` | *Lights of the north* (2023–2024) [Exhibition]. Harbour Light Museum, Northfield. 14 October 2023–3 March 2024. |
+| Exhibition | `*Title* (Year) [Exhibition]. Venue, city. Dates.` – known artist: `Artist (Year) *Title* [Exhibition or Online exhibition]. Venue. Dates. [Available at …]` | *Lights of the north* (2024) [Exhibition]. Harbour Light Museum, Northfield. 2 April–28 July 2024. |
 | Installation / exhibit | `Artist (Year) *Title* [Installation]. Gallery (Viewed: date).` | Sato, K. (2011) *The keeper's room* [Installation]. Northfield Gallery, Northfield (Viewed: 28 July 2025). |
 | Photograph, print | `Photographer (Year) *Title* [Photograph]. Publisher.` | Ahlers, K. (2024) *Redevelopment at the old docks* [Photograph]. Then & Now Press. |
 | Image online, incl. library databases | `Creator (Year) *Title or description* [Medium]. Available at: online address (Accessed: date).` | Okafor, R. (1983) *Harbour festival dancers* [Photograph]. Available at: [online address] (Accessed: 24 July 2025). |
@@ -300,9 +300,9 @@ Write explanations in English by default; if the user writes in another language
 **Source type:** Journal article with DOI
 
 **Reference list:**
-Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', *Review of Maritime Economics*, 25(4), pp. 275–290. Available at: [full DOI]
+Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', *Review of Maritime Economics*, 47(4), pp. 297–312. Available at: [full DOI]
 
-**In-text:** (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019) · with page: (Halvorsen and Brandt, 2019, p. 280)
+**In-text:** (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019) · with page: (Halvorsen and Brandt, 2019, p. 305)
 
 **Check:** – (or list of [MISSING]/[CHECK] items and ⚠ inferred format)
 ```
