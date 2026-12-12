@@ -33,7 +33,7 @@ Example output for a journal article:
 
 ```
 Source type:     Journal article with DOI
-Reference list:  Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', Review of Maritime Economics, 25(4), pp. 275–290. Available at: [full DOI]
+Reference list:  Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', Review of Maritime Economics, 47(4), pp. 297–312. Available at: [full DOI]
 In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019)
 ```
 
